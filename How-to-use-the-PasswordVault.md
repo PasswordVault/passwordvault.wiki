@@ -45,3 +45,5 @@ Every time you use a password, it is added to the front of you favorites. These 
 The favorite list is stored to the SD card every time you use a new password. This way, the list is kept across uses of the device.
 
 When you press the topmost button on the filter screen without entering any letters, you are directly presented with the favorite screen. This way, your favorites are only one click away after unlocking your device. 
+
+You can easily distinguish the list from the favorite screen. The latter one shows a ***, the former one a *#* in the topleft corner.
