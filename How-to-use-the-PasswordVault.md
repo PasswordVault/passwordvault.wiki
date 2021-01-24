@@ -10,3 +10,14 @@ If you need to traverse more than one digit in a given directory, you can keep t
 
 You can correct a type by selecting the *<*. After entering all digits, select *>* to unlock your PasswordVault. If you entered the master key korrectly, the software shows the next screen. If not, the master key is cleared and you can try again.
 
+## Filter Screen
+
+Once unlocked, you are greeted with the filter screen.
+
+![The filter screen](https://raw.githubusercontent.com/PasswordVault/passwordvault/master/promo/1.8/filter.jpg)
+
+Here, you can key in search terms to quickly find your desired account password. Matching is case insensitive and starts from the beginning of the accounts' names. Only those characters are presented that are actually contained in any of your accounts' names, so some letters or digits may be missing.
+
+![The filter screen with some letters entered](https://raw.githubusercontent.com/PasswordVault/passwordvault/master/promo/1.8/filter-active.jpg)
+
+While you proceed by adding more and more characters, the resulting number of filtered passwords is shown below the character table. Once you have reached about a dozen passwords, you can proceed to the next screen. 
