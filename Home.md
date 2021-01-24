@@ -2,3 +2,4 @@
 * [How to use the PasswordVault](How-to-use-the-PasswordVault)
 * [Other hardware options to manage your passwords](../blob/master/README.md#other-options)
 * [Why this solution](../blob/master/README.md#why-this-solution)
+* [Plan for features leading to v2](../projects/1)
