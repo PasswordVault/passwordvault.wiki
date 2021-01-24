@@ -8,7 +8,7 @@ Use the joystick's up/down/left/right buttons to navigate the digits and press i
 
 If you need to traverse more than one digit in a given directory, you can keep the joystick pressed in that direction. After a short delay, the joystick auto-repeats and keeps going in that direction until the last digit in this direction is reached or you let go of the joystick.
 
-You can correct a type by selecting the *<*. After entering all digits, select *>* to unlock your PasswordVault. If you entered the master key korrectly, the software shows the next screen. If not, the master key is cleared and you can try again.
+You can correct a type by selecting the __<__. After entering all digits, select __>__ to unlock your PasswordVault. If you entered the master key correctly, the software shows the next screen. If not, the master key is cleared and you can try again.
 
 ## Filter Screen
 
@@ -46,4 +46,4 @@ The favorite list is stored to the SD card every time you use a new password. Th
 
 When you press the topmost button on the filter screen without entering any letters, you are directly presented with the favorite screen. This way, your favorites are only one click away after unlocking your device. 
 
-You can easily distinguish the list from the favorite screen. The latter one shows a ***, the former one a *#* in the topleft corner.
+You can easily distinguish the list from the favorite screen. The latter one shows a __*__, the former one a __#__ in the topleft corner.
