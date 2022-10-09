@@ -36,7 +36,9 @@ You select an account by pressing the joystick. Before you do this however, make
 
 You leave this screen and return to the list by pressing the topmost button on the right of the device.
 
-You use the same button (the other two below it have not function yet) to change screens. Every time you press it, you choose either of the filter screen, the favorite screen, or the list screen.
+You use the same button (the other two below it have not function yet) to change screens. Every time you press it, you choose either of the filter screen, the favorite screen, or the list screen. Here is an overview:
+
+![Navigation](https://raw.githubusercontent.com/PasswordVault/passwordvault/master/promo/nav.svg)
 
 ## Favorite Screen
 
